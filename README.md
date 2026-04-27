@@ -30,6 +30,20 @@ Install the standalone skill folder from GitHub:
 npx codex-marketplace add rjdunlap/suno/skills/suno-songwriting --skill
 ```
 
+### Gemini CLI
+
+Install as a Gemini CLI extension:
+
+```text
+gemini extensions install https://github.com/rjdunlap/suno
+```
+
+Or install just the standalone Agent Skill:
+
+```text
+gemini skills install https://github.com/rjdunlap/suno.git --path skills/suno-songwriting
+```
+
 ### Claude.ai
 
 Download [`suno-songwriting.skill`](suno-songwriting.skill) or zip the [`suno-songwriting/`](suno-songwriting/) folder, then upload it in Claude under Customize > Skills > Upload a skill.
@@ -40,8 +54,15 @@ Download [`suno-songwriting.skill`](suno-songwriting.skill) or zip the [`suno-so
 - [`skills/suno-songwriting/`](skills/suno-songwriting/) - standalone Agent Skills layout
 - [`plugins/suno-songwriting/`](plugins/suno-songwriting/) - Claude Code plugin wrapper
 - [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) - Claude Code marketplace manifest
+- [`gemini-extension.json`](gemini-extension.json) - Gemini CLI extension manifest
 - [`suno-songwriting.skill`](suno-songwriting.skill) - packaged skill bundle
+
+## Marketplace Discovery
+
+For Gemini CLI gallery discovery, this repository includes a root [`gemini-extension.json`](gemini-extension.json). Add the GitHub topic `gemini-cli-extension` in the repository About panel so the Gemini extension gallery can index it.
+
+For Claude Code discovery, this repository includes [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json), so users can add it as a plugin marketplace.
 
 ## Discovery Keywords
 
-Suno, Suno AI, songwriting, AI music, lyrics, lyric writing, song prompts, metatags, chorus, hook, bridge, verse, album construction, genre fusion, Agent Skills, Claude Skills, Claude Code plugin, Codex Skills.
+Suno, Suno AI, songwriting, AI music, lyrics, lyric writing, song prompts, metatags, chorus, hook, bridge, verse, album construction, genre fusion, Agent Skills, Claude Skills, Claude Code plugin, Codex Skills, Gemini CLI extension, Gemini Skills.
