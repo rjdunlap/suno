@@ -1,0 +1,19 @@
+{
+  "name": "suno-songwriting",
+  "description": "Suno AI songwriting skill for lyrics, prompts, song structures, metatags, albums, and genre-fusion tracks.",
+  "author": {
+    "name": "Robert Dunlap",
+    "url": "https://github.com/rjdunlap"
+  },
+  "homepage": "https://github.com/rjdunlap/suno",
+  "repository": "https://github.com/rjdunlap/suno",
+  "license": "MIT",
+  "keywords": [
+    "suno",
+    "songwriting",
+    "lyrics",
+    "music",
+    "agent-skills",
+    "claude-code"
+  ]
+}

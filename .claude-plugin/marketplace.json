@@ -1,0 +1,14 @@
+{
+  "name": "suno",
+  "owner": {
+    "name": "Robert Dunlap",
+    "url": "https://github.com/rjdunlap"
+  },
+  "plugins": [
+    {
+      "name": "suno-songwriting",
+      "source": "./plugins/suno-songwriting",
+      "description": "Suno AI songwriting skill for lyrics, prompts, song structures, metatags, albums, and genre-fusion tracks."
+    }
+  ]
+}

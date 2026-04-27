@@ -1,6 +1,6 @@
 ---
 name: suno-songwriting
-description: Write structurally sound, performance-ready songs for Suno AI — with intentional sections, energy curves, vocal direction, and metatags that tell the model how to perform the track. Use this skill whenever the user wants to write a song, generate Suno prompts/lyrics, design a chorus or hook, plan a song structure (verse/pre-chorus/chorus/bridge), build out a full album or EP concept, or rebuild "something like [a reference track]" without copying it. Trigger on any mention of Suno, song lyrics, songwriting, song structure, metatags, choruses, bridges, hooks, verses, or building songs in a particular style or genre — even casual asks like "help me write a song about X" or "I want something that sounds like late-90s trip-hop."
+description: Write Suno AI songs, lyrics, prompts, structures, hooks, choruses, bridges, metatags, albums, and genre-fusion tracks with performance-ready energy curves.
 ---
 
 # Suno Songwriting
