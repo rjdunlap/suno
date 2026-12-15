@@ -2,49 +2,44 @@
 
 Reusable song structure skeletons for Suno. Pick the closest match to the song you're building, then customize the production DNA and lyrics to fit.
 
+On v6, each section gets a header plus one short cue (three descriptors at most), and the dynamic plan also goes in the Style brief's Arc sentence. Text in parentheses below is a note to you, not something to paste into Suno.
+
 ## The default skeleton (works for ~80% of songs)
 
 ```
-[Intro]
-[Instrumental Intro][Atmospheric][Style: define DNA here]
-(Set sonic identity – no heavy vocals)
+[Intro: atmospheric, instrumental]
+(Set sonic identity; no vocals)
 
-[Verse 1]
-[Soft Vocal][Storytelling][Minimal Beat]
+[Verse 1: soft vocal, minimal beat]
 (Introduce theme, situation, emotion)
 
-[Pre-Chorus]
-[Build][Rising Emotion][Increasing Intensity]
+[Pre-Chorus: rising, tighter rhythm]
 (Create tension leading into chorus)
 
-[Chorus]
-[High Energy][Catchy Hook][Full Instrumentation][Emotional Peak]
+[Chorus: full band, hook up front]
 (Main message, memorable, repeatable)
 
-[Verse 2]
-[Soft Vocal][Added Layers][Story Development]
+[Verse 2: soft vocal, added layers]
 (Expand or deepen the story)
 
-[Pre-Chorus]
-[Build][More Urgent]
+[Pre-Chorus: more urgent]
 (Slight variation from first)
 
-[Chorus]
-[High Energy][Reinforced Hook]
+[Chorus: full band, stronger]
 (Familiar but stronger)
 
-[Bridge]
-[Breakdown OR Emotional Shift][Contrast][Optional Vocal Change]
+[Bridge: breakdown, vocal change]
 (New perspective or twist)
 
-[Final Chorus]
-[Max Energy][Layered Vocals][Adlibs]
-(Biggest emotional payoff)
+[Final Chorus: biggest, layered vocals, ad-libs]
+(Biggest emotional payoff; consider doubling it)
 
-[Outro]
-[Fade Out OR Instrumental][Resolution]
-(Close the emotional arc)
+[Instrumental Outro]
+[Hard Stop]
+[End]
 ```
+
+Matching Arc sentence for the Style brief: *"Verses sparse and close, choruses open to full band, bridge strips back with a vocal change, final chorus is the biggest moment, short instrumental tail."*
 
 ## Drop-based structure (electronic / modern pop)
 
@@ -82,29 +77,35 @@ These are optional building blocks for any structure above:
 
 ### Drop section
 ```
-[Drop]
-[Bass Drop][Instrumental Hook][High Energy]
+[Drop: bass drop, instrumental hook]
 ```
 
 ### Instrumental solo
 ```
 [Guitar Solo]
-[Emotional Peak]
 ```
 (Substitute any instrument: sax solo, synth lead, piano break.)
 
 ### Breakdown
 ```
-[Breakdown]
-[Minimal Beat][Whisper Vocal OR No Vocal]
+[Breakdown: minimal beat, whispered vocal]
 ```
 
 ### Post-chorus / vocal hook
 ```
-[Post-Chorus]
-[Wordless Vocal Hook OR Repeated Tag]
+[Post-Chorus: wordless vocal hook]
 ```
 A short instrumental-with-vocal-tag section that follows the chorus. Common in modern pop. Adds memorability without needing more lyrics.
+
+### Endings
+
+```
+[Instrumental Outro]
+[Hard Stop]
+[End]
+```
+
+For a fade: `[Fade Out]` then `[End]`. v6 cuts off or loops without a landing zone like this.
 
 ## Energy curve reference
 

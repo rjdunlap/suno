@@ -191,7 +191,7 @@ Suno Style Prompt
 [full prompt]
 
 Excluded Styles
-[sirens, horns, crash sounds, sudden silence, aggressive tempo, chaotic drums, sleepy ambience]
+[3–5 short nouns for the Exclude field, e.g. sirens, car horns, crash sounds, sudden silence]
 
 Optional Lyrics
 [simple hook, concrete road imagery, low cognitive load]

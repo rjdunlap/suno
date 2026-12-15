@@ -227,7 +227,65 @@ Your name still turns in the lock of my mouth.
 
 ---
 
-## 10. Final lyric quality check
+## 10. The hook is the title
+
+The chorus hook carries the song's identity. A strong hook:
+
+- Is the **title**, or contains it.
+- Is **3–8 syllables**: a familiar phrase with a twist ("Two cups, one pour", "Leave the light on wrong").
+- Is **heard early** (by the first chorus, ideally inside the first 30–45 seconds) and **sung several times**.
+- **Turns** in the final chorus: the same words, but the bridge has changed what they mean, or one word changes.
+
+If the hook doesn't meet at least three of these, rewrite it before the verses.
+
+---
+
+## 11. AI-cliché ban list
+
+Language models (including the one writing this) reach for the same words, and Suno listeners now hear them as "AI lyrics." Avoid these unless the song is deliberately about them, and replace them with a physical, specific image:
+
+- **Light and fire:** neon, glow, ignite, spark, flame, blaze, burning bright, embers
+- **Breakage:** shattered, broken pieces, fragments, crumble, shards
+- **Sound and space:** echoes, whispers in the dark, silence screams, void, abyss
+- **Sky and night:** starlight, under the stars, midnight city, the endless sky, chasing the sun
+- **Motion clichés:** rise above, break free, take flight, soar, dance in the rain, chase my dreams
+- **Abstract filler:** destiny, journey, tapestry, symphony, ethereal, eternity, forevermore, unspoken
+- **Tech gloss:** digital heart, electric soul, code, glitch, pixel (unless the song is literally about tech)
+
+One of these in a song can be fine. Two or more in a verse is a rewrite.
+
+---
+
+## 12. v6 lyric formatting
+
+v6 tends to rush syllables and deliver one flat note per syllable. Text formatting in the Lyrics box changes how it sings. *(Community, widely confirmed unless marked)*
+
+| Want | Write | Don't write |
+|---|---|---|
+| A held note | Repeated vowels: `shiiine`, `roooad`, `nooow` | Hyphens (`shi-i-ine`): they add syllables and make rushing worse |
+| A breath or pause mid-line | A mid-line comma: `I held on, to nothing` | A comma at the end of a line: it can cause stutters |
+| Harder delivery on a word | CAPS on one stressed word: `I NEVER asked` | Whole lines in caps |
+| A pause at the end of a line | A bare `[Silence]` after the line *(a few reports)* | `[Silence][Break]` stacked: they weaken each other |
+| Backing vocals or ad-libs | Parentheses: `I'm still here (still here)` | A per-line `[Backing Vocals]` tag: it can get sung |
+| More runtime for a section | Split it into two headers (`[Verse 1]`, `[Verse 1b]`) | One very long section |
+
+Escalate CAPS words toward the final chorus so the performance climbs with the arc.
+
+---
+
+## 13. Other languages and translation
+
+v6.1 improved pronunciation across languages, but the same rules apply in every language: short singable phrases, standard spelling, and repetition for unusual words.
+
+- **Translate for singability, not word for word.** Keep the original's meaning, meter, rhyme positions, and emotional arc; change the words when a literal line won't sing.
+- **Match syllable counts** line by line with the original melody if you're adapting an existing song.
+- **One language per section** is more reliable than switching mid-line. If you mix, switch at a section header and name both languages in the Style brief ("Spanish verses, English chorus").
+- **Write in the language's normal script.** Romanized or phonetic spellings can be misread; if a word still misfires, repeat it in context.
+- Name the accent or dialect in the Style brief's vocal sentence when it matters ("Brazilian Portuguese, soft carioca accent").
+
+---
+
+## 14. Final lyric quality check
 
 Before accepting a lyric, ask:
 
@@ -237,3 +295,6 @@ Before accepting a lyric, ask:
 - [ ] Are there at least three strong internal sound moments?
 - [ ] Are any lines only *explaining* feelings that could be shown through behavior?
 - [ ] Does the final chorus mean more than the first chorus?
+- [ ] Does the hook meet at least three of the hook rules?
+- [ ] No more than one word from the AI-cliché ban list?
+- [ ] Held notes, breaths, and stresses formatted for v6?

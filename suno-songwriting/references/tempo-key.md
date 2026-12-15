@@ -16,15 +16,17 @@ For instrumental or sound-healing prompts, put BPM/key near the front:
 60 BPM in D minor, sound healing ambient, sustained tanpura-style drone, low frame drum every two beats, bowed cello, airy vocal pads, gradual 8-minute arc
 ```
 
-For songs with sections, reinforce tempo/key in metatags:
+For songs with sections, reinforce tempo/key in short section cues (three descriptors at most on v6):
 
 ```
-[Intro, 60 BPM, D minor, free-time drone, breathy vocal texture]
-[Verse 1, sparse D minor progression, soft pulse, intimate vocal]
-[Chorus, same 60 BPM pulse, wider pads, layered humming]
-[Bridge, suspended harmony, near-whisper vocal, reduced percussion]
-[Outro, D minor drone, slowing breath feel, fading overtone pad]
+[Intro: 60 BPM, D minor drone]
+[Verse 1: sparse, intimate vocal]
+[Chorus: same pulse, wider pads]
+[Bridge: suspended harmony, near-whisper]
+[Outro: D minor drone, fading]
 ```
+
+BPM is a soft hint on v6, and it's sometimes read at double time. Pair the number with a feel word ("60 BPM, slow breath-paced").
 
 For **Suno Sounds** loops, use the dedicated BPM and Key controls when available — BPM is especially useful for musical loops and Key assigns a specific musical key (e.g., C major, A minor).
 
@@ -34,7 +36,7 @@ When BPM and key matter, state them three ways:
 
 ```
 Style:          60 BPM, D minor, meditative ambient sound healing
-Section tag:    [Intro, 60 BPM, D minor drone, breath-paced texture]
+Section cue:    [Intro: 60 BPM, D minor drone]
 Lyric/cue:      Sustain each phrase over long rests; no rushed delivery
 ```
 

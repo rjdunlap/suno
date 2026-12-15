@@ -2,7 +2,7 @@
 
 This walks through how to deconstruct a real song into structural and production principles you can rebuild from. The example is a well-known modern synthpop hit from the late 2010s/early 2020s — call it "the synthwave-revival hit" — chosen because it's simple, precise, and extremely effective.
 
-The point is the *method*. You can apply the same breakdown process to any reference Robert hands you.
+The point is the *method*. You can apply the same breakdown process to any reference the user hands you.
 
 ## Full structure
 

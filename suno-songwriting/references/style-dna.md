@@ -6,7 +6,53 @@ Production DNA descriptions you can use as starting points. **Never reference ar
 
 Naming an artist anchors the song to that artist's specific catalog and personality, which (a) limits what Suno produces and (b) tends toward imitation. Production DNA gives the model the *ingredients* and lets the song be its own thing.
 
-When offering Robert options, describe each one in DNA terms: "intimate folk — fingerpicked nylon-string guitar, breathy close-mic vocal, room-tone reverb" rather than "folk like [Artist]."
+When offering the user options, describe each one in DNA terms: "intimate folk — fingerpicked nylon-string guitar, breathy close-mic vocal, room-tone reverb" rather than "folk like [Artist]."
+
+## From palette to Style brief (v6)
+
+A palette is a list of ingredients. Suno v6 works better when you turn it into a short **producer brief**: plain sentences ordered Identity → Pulse → Players → Performance → Arc → Mix → Constraints, 250–450 characters.
+
+**Template:**
+
+```
+[Genre + subgenre], [BPM] BPM, [key]. [Drum/groove sentence with a verb]. [Each instrument and its job]. [Lead vocal identity, and how it changes by section]. [Arc: what strips down, what builds, where the peak is]. [One mix line for vocal placement and space]. [Consistency note.]
+```
+
+**Example (intimate bedroom folk):**
+
+```
+Intimate bedroom folk, 76 BPM, G major. Brushed snare barely there, mostly felt. Fingerpicked nylon guitar carries the song, upright bass enters in the first chorus, pedal steel answers the last lines. Close, breathy female lead, half-whispered in verses, opening up in choruses. Bridge drops to guitar and voice, final chorus adds doubled vocal. Dry close-miked vocal up front, small room reverb. Keep vocal tone steady throughout.
+```
+
+**Default vocal mix line.** v6 often buries the vocal. Unless the style calls for a wet vocal (shoegaze, ambient, trip-hop), include a line like: *"Dry close-miked lead vocal, vocal-forward mix, short room only."* *(Community)*
+
+**Give instruments verbs, not just names.** v6 thins out arrangements it isn't told to keep busy. Describe what each part *does*:
+
+| Instead of | Write |
+|---|---|
+| electric guitars | interlocking melodic leads, driving power chords |
+| aggressive drums | relentless drums, active fills, ghost notes, ride bell accents |
+| bass guitar | active melodic bassline countering the guitar riff |
+| banjo and fiddle | rolling three-finger banjo, fiddle trading breaks with the mandolin |
+| synths | arpeggiated analog lead climbing each bar, sustained pad underneath |
+| horns | stabbing brass on the offbeats, saxophone answering each vocal line |
+
+If verses keep thinning out when they shouldn't, add: *"full-band energy throughout, active bass and drums under every verse."*
+
+**Describe the vocal by register, texture, and delivery**, not only gender: "mature low-mid male, gritty chest voice, raspy melodic cleans" or "light airy falsetto, breathy and close-mic, doubled on the hook." If a female vocal turns operatic when you want rock, name the chest voice and the rock delivery directly.
+
+**Production clause: name the fix, not "professional production."** When takes come back muddy, distant, or smeared, add the clause for the fault:
+
+| Fault | Clause to add to Style |
+|---|---|
+| Muddy or blanketed | open defined low-mids, clear high-end air, crisp transients |
+| Vocal sounds far away | close-mic lead vocal, intimate vocal presence |
+| Loudness swings between sections | stable vocal intensity and loudness, consistent mix throughout |
+| Instruments blur into one wall | layered instruments with clear separation |
+
+All-purpose version: *"high-fidelity studio production, close-mic vocals, crisp transients, clear instrument separation, open low-mids, stable loudness."* Add mix words only for a real goal or a fault you've heard; otherwise they compete with the arrangement. *(Community field notes, adapted from [regiellis/suno-songwriter-agent-skill](https://github.com/regiellis/suno-songwriter-agent-skill))*
+
+**Negatives don't belong here.** Mix notes like "no compression slam" in the palettes below are descriptions; in the actual Style field, say it positively ("dynamic, lightly compressed") and put anything that must not appear in Exclude.
 
 ## Palette: intimate bedroom folk
 
@@ -80,8 +126,6 @@ When offering Robert options, describe each one in DNA terms: "intimate folk —
 
 ## Palette: ambient devotional / sound healing
 
-(Useful given Robert's interest in sound healing and family music practice.)
-
 - **Instruments**: crystal singing bowls, Tibetan singing bowls, tingsha bells, Koshi chimes, drone (tanpura or synth pad), gentle hand drum or no percussion
 - **Vocal**: wordless humming, mantra-style repetition, breathy, often layered in unison
 - **Mix**: very long reverb tails, no compression, room-tone, slow swelling dynamics
@@ -99,4 +143,4 @@ If none of the above fits, build one from scratch by answering:
 6. **Mix character** — wet/dry, lo-fi/hi-fi, wide/narrow, compressed or dynamic
 7. **Era marker** — what period or production tradition does this echo?
 
-Write that out as a paragraph and convert to metatags.
+Write that out as a Style brief using the template above, and use a few of the words as section cues.

@@ -116,8 +116,8 @@ Reinforce the dominant layer with more tags than the supporting layers. If Andea
 
 ## Suno parameter recommendations for fusion
 
-- **Style Influence: 0.45–0.65** — too high forces one influence to dominate and the fusion collapses; too low and there's no anchoring identity
-- **Weirdness: 0.5–0.75** — fusion benefits from controlled deviation; the model needs latitude to merge influences in unexpected ways
+- **Style Influence: 60–75%**: too high forces one influence to dominate and the fusion collapses; too low and there's no anchoring identity
+- **Weirdness: 35–55%**: fusion benefits from controlled deviation, but v6 wanders off the brief above that
 
 ## Final principle
 

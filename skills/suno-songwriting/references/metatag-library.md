@@ -1,6 +1,27 @@
 # Metatag Library
 
-Working library of Suno metatags organized by what they control. Mix and match — every section should typically have one tag from each of the relevant categories (emotion, voice, dynamics, production), not a wall of every possible tag.
+Working vocabulary for Suno section cues and Style briefs, organized by what it controls.
+
+## How to use this on v6
+
+- **Most of these words work best inside the Style brief**, written into sentences ("brushed drums, walking upright bass, breathy female vocal"). v6 follows the Style field more reliably than bracket descriptors.
+- **In the lyrics, use one short cue per section**, three descriptors at most: `[Chorus: belted, layered vocals, full band]` or a header line followed by `[Belted, layered vocals, full band]`.
+- **Never tag individual lines.** Per-line tags get sung as lyrics on v6.
+- **Evidence:** structure headers (`[Intro]`, `[Verse]`, `[Pre-Chorus]`, `[Chorus]`, `[Bridge]`, `[Outro]`, `[Guitar Solo]`, `[Instrumental Outro]`, `[Hard Stop]`, `[End]`, `[Fade Out]`) are widely confirmed on v6. Descriptor words inside brackets are suggestions; v6.1 reads them better than v6, but test before relying on one. Suno publishes no official tag list.
+
+## Structure and ending tags (confirmed)
+
+`[Intro]` `[Verse 1]` `[Pre-Chorus]` `[Chorus]` `[Post-Chorus]` `[Bridge]` `[Final Chorus]` `[Breakdown]` `[Drop]` `[Instrumental Break]` `[Guitar Solo]` `[Outro]` `[Instrumental Outro]` `[Fade Out]` `[Hard Stop]` `[End]`
+
+**Default ending stack** after the last lyric: `[Instrumental Outro]` `[Hard Stop]` `[End]`.
+
+## Duets and multiple voices
+
+v6.1 switches duet voices more reliably than v6. *(Official)*
+
+- Name both singers in the Style brief: "Duet: warm male baritone and bright female alto, trading verses, harmonizing on the chorus."
+- Label sections by singer: `[Verse 1: male vocal]`, `[Verse 2: female vocal]`, `[Chorus: both, harmonized]`.
+- Keep each singer to whole sections or whole lines; switching mid-line is unreliable.
 
 ## Emotion / mood
 
@@ -74,6 +95,6 @@ Useful as a top-level frame, but always pair with specific production tags above
 ## Composition tips
 
 - **One sonic world per song.** Don't mix `[Synthwave]` and `[Boom Bap]` unless the contrast itself is the concept.
-- **3–5 tags per section is plenty.** More than that and the model can't prioritize.
-- **Tag the change, not the same.** If Verse 2 is identical to Verse 1, the model will repeat. Add or swap a tag (`[Added Layers]`, `[Doubled Vocal]`, `[More Urgent]`) to signal evolution.
+- **Three descriptors per cue is plenty.** More than that and the model can't prioritize, and long cues can be sung.
+- **Cue the change, not the same.** If Verse 2 is identical to Verse 1, the model will repeat. Swap a cue word (`added layers`, `doubled vocal`, `more urgent`) to signal evolution.
 - **Bridge is for contrast.** Use a tag that's clearly different from the verse and chorus tags — vocal change, breakdown, key shift, instrumentation swap.
