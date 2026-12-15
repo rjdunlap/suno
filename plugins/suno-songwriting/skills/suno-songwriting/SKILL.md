@@ -189,7 +189,11 @@ v6's take-to-take variance can be bigger than the effect of a prompt edit. Befor
 4. **A wrong word** → Edit Lyrics (web, three-dot menu) keeps melody and arrangement. Replace Section and natural-language chat edits are hit-or-miss on v6 (ignored words, volume/timbre seams), so check the result before keeping it.
 5. **Doesn't sing the line right** → reformat the lyric (stretched vowels, breath commas, caps) and regenerate.
 
-Judge every change on at least two takes.
+Judge every change on at least two takes, and **change one lever per run** (the Style brief, one slider, or the model), so you know what helped.
+
+**Extending well:** put only the *new* sections in the Lyrics box, keep the Style brief identical to the original (or the seam shows), and finish the last extension with `[End]`.
+
+**Keep a recipe.** When a take is good, save its exact Style, Exclude, settings, and model next to the song. Save revisions as new versions rather than overwriting, so a good result can be reproduced across an album.
 
 ## "Make me something like [reference]": the rebuild process
 
@@ -271,9 +275,13 @@ Bridge transitions, breakdowns, and genre shifts are where Suno fails most often
 
 Phrase it as transformation, not a cut.
 
+### Intros: define them or skip them
+
+An undefined intro can invite improvised vocal noise. Either start the lyric straight away under `[Intro]`, or use `[Instrumental Intro]` and describe what plays in the Style brief.
+
 ### Endings: give v6 a landing zone
 
-v6 often cuts off the last line or loops the outro forever. End every song with an instrumental buffer and stop tags after the final lyric:
+v6 often cuts off the last line or loops the outro forever. Add a Style sentence such as "Finishes every written lyric, then a short instrumental outro and a hard stop," and end the Lyrics with an instrumental buffer and stop tags after the final lyric:
 
 ```
 [Instrumental Outro]
@@ -281,7 +289,7 @@ v6 often cuts off the last line or loops the outro forever. End every song with 
 [End]
 ```
 
-or `[Fade Out]` then `[End]` for a fade. Doubling the final chorus also produces a stronger ending.
+or `[Fade Out]` then `[End]` for a fade. Doubling the final chorus also produces a stronger ending. `[Hard Stop]` and `[End]` are community conventions that request an ending but can't enforce it; for an exact end time, use Crop.
 
 ### Environmental / FX sounds: lyrics beat tags
 

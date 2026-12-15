@@ -119,3 +119,8 @@ v6 drifts in vocal character between generations, so plan the voice before the s
 3. **Voices** (formerly Personas). Upload or pick a Voice for the lead. Upload length is 15 seconds to 4 minutes. Users report mixed results on v6: some find it more consistent, others find older Voices changed timbre. Test on two songs before committing an album. *(Community, disputed)*
 4. **Custom Models** (beta, Pro/Premier). Train on at least 6 of your own songs in the album's sound; up to 3 models per account; about 100 credits. Users report this is the strongest fix for v6 drifting to generic pop. Only upload tracks you own.
 5. **Same mix line.** Keep the Style brief's mix sentence identical across tracks so the album sounds like one room.
+6. **Recipe log.** For every keeper, record the exact Style, Exclude, model, Variety, sliders, Max Mode, and which take you kept. A simple table per album is enough:
+
+| Track | Model | Style Influence | Weirdness | Kept take | Style text |
+|---|---|---|---|---|---|
+| 1. Opener | v6.1 | 85% | 25% | B | (paste) |

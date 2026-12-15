@@ -21,6 +21,9 @@ Retargets the skill at Suno v6.1 and the v6 family. Pre-v6 models were retired o
 - v6 lyric formatting (stretched vowels, breath commas, caps for stress, parentheses for backing vocals), hook rules, and an AI-cliché ban list in `lyric-craft.md`.
 - Duet guidance, evidence labels on tags, and Voices / Custom Models guidance for albums.
 - Optional handoff to the Suno MCP when it's connected.
+- Instrument-activity verbs, vocal register/texture descriptions, and a fault-to-production-clause table in `style-dna.md` (adapted from regiellis/suno-songwriter-agent-skill).
+- Intro guidance, one-lever-per-run iteration, Extend tips, and a recipe log for keepers.
+- Translation and multilingual rules in `lyric-craft.md`.
 - `scripts/lint_song.py`: checks field lengths, cue size, per-line tags, inline negatives, clichés, and the ending stack.
 - `evals/`: ten eval prompts and lint fixtures.
 - `scripts/sync.py` and a CI check that keeps the three mirrors and the `.skill` bundle identical to `suno-songwriting/`.

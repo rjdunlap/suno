@@ -26,6 +26,32 @@ Intimate bedroom folk, 76 BPM, G major. Brushed snare barely there, mostly felt.
 
 **Default vocal mix line.** v6 often buries the vocal. Unless the style calls for a wet vocal (shoegaze, ambient, trip-hop), include a line like: *"Dry close-miked lead vocal, vocal-forward mix, short room only."* *(Community)*
 
+**Give instruments verbs, not just names.** v6 thins out arrangements it isn't told to keep busy. Describe what each part *does*:
+
+| Instead of | Write |
+|---|---|
+| electric guitars | interlocking melodic leads, driving power chords |
+| aggressive drums | relentless drums, active fills, ghost notes, ride bell accents |
+| bass guitar | active melodic bassline countering the guitar riff |
+| banjo and fiddle | rolling three-finger banjo, fiddle trading breaks with the mandolin |
+| synths | arpeggiated analog lead climbing each bar, sustained pad underneath |
+| horns | stabbing brass on the offbeats, saxophone answering each vocal line |
+
+If verses keep thinning out when they shouldn't, add: *"full-band energy throughout, active bass and drums under every verse."*
+
+**Describe the vocal by register, texture, and delivery**, not only gender: "mature low-mid male, gritty chest voice, raspy melodic cleans" or "light airy falsetto, breathy and close-mic, doubled on the hook." If a female vocal turns operatic when you want rock, name the chest voice and the rock delivery directly.
+
+**Production clause: name the fix, not "professional production."** When takes come back muddy, distant, or smeared, add the clause for the fault:
+
+| Fault | Clause to add to Style |
+|---|---|
+| Muddy or blanketed | open defined low-mids, clear high-end air, crisp transients |
+| Vocal sounds far away | close-mic lead vocal, intimate vocal presence |
+| Loudness swings between sections | stable vocal intensity and loudness, consistent mix throughout |
+| Instruments blur into one wall | layered instruments with clear separation |
+
+All-purpose version: *"high-fidelity studio production, close-mic vocals, crisp transients, clear instrument separation, open low-mids, stable loudness."* Add mix words only for a real goal or a fault you've heard; otherwise they compete with the arrangement. *(Community field notes, adapted from [regiellis/suno-songwriter-agent-skill](https://github.com/regiellis/suno-songwriter-agent-skill))*
+
 **Negatives don't belong here.** Mix notes like "no compression slam" in the palettes below are descriptions; in the actual Style field, say it positively ("dynamic, lightly compressed") and put anything that must not appear in Exclude.
 
 ## Palette: intimate bedroom folk

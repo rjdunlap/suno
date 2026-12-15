@@ -273,7 +273,19 @@ Escalate CAPS words toward the final chorus so the performance climbs with the a
 
 ---
 
-## 13. Final lyric quality check
+## 13. Other languages and translation
+
+v6.1 improved pronunciation across languages, but the same rules apply in every language: short singable phrases, standard spelling, and repetition for unusual words.
+
+- **Translate for singability, not word for word.** Keep the original's meaning, meter, rhyme positions, and emotional arc; change the words when a literal line won't sing.
+- **Match syllable counts** line by line with the original melody if you're adapting an existing song.
+- **One language per section** is more reliable than switching mid-line. If you mix, switch at a section header and name both languages in the Style brief ("Spanish verses, English chorus").
+- **Write in the language's normal script.** Romanized or phonetic spellings can be misread; if a word still misfires, repeat it in context.
+- Name the accent or dialect in the Style brief's vocal sentence when it matters ("Brazilian Portuguese, soft carioca accent").
+
+---
+
+## 14. Final lyric quality check
 
 Before accepting a lyric, ask:
 
