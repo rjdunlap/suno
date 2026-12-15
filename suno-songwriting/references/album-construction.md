@@ -96,9 +96,9 @@ A solid 10-track default to adapt:
 9. Resolution track — start of recovery; the listener feels the arc resolving
 10. Outro (closure / fade) — `[Stripped Back][Resolution][Long Fade Out]`
 
-## Designing an album with Robert: the process
+## Designing an album: the process
 
-When Robert wants to build an album:
+When the user wants to build an album:
 
 1. **Define core theme** in one sentence (not "love" but "the slow collapse of a long relationship" or "becoming a parent")
 2. **Pick the mode** — narrative, emotional arc, or vibe-world
@@ -109,3 +109,13 @@ When Robert wants to build an album:
 7. **Plan transitions** — even if they're loose, decide which tracks should feel connected
 
 Then generate songs one at a time, keeping the palette consistent and varying within it.
+
+## Keeping one singer across an album (v6)
+
+v6 drifts in vocal character between generations, so plan the voice before the songs.
+
+1. **Shared vocal sentence.** Write one vocal identity sentence and paste it, unchanged, into every track's Style brief ("One consistent lead: warm, close baritone, conversational in verses, open and sustained in choruses.").
+2. **Lock the settings.** Same model, Variety Off, and the same Style Influence and Weirdness across the album.
+3. **Voices** (formerly Personas). Upload or pick a Voice for the lead. Upload length is 15 seconds to 4 minutes. Users report mixed results on v6: some find it more consistent, others find older Voices changed timbre. Test on two songs before committing an album. *(Community, disputed)*
+4. **Custom Models** (beta, Pro/Premier). Train on at least 6 of your own songs in the album's sound; up to 3 models per account; about 100 credits. Users report this is the strongest fix for v6 drifting to generic pop. Only upload tracks you own.
+5. **Same mix line.** Keep the Style brief's mix sentence identical across tracks so the album sounds like one room.

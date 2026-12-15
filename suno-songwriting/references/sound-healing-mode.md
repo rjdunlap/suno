@@ -265,7 +265,7 @@ Suno Style Prompt
 [full prompt in a code block]
 
 Excluded Styles
-[no verse, no chorus, no pop, no lead vocal, no beat drop, no dramatic climax — etc.]
+[3–5 short nouns for the Exclude field, e.g. verse, chorus, lead vocal, beat drop, dramatic climax]
 
 Phase Map
 [Arrival]
@@ -275,7 +275,7 @@ Phase Map
 [Integration]
 
 Suggested Suno Parameters
-[Style Influence and Weirdness values — for healing, lower Weirdness (0.2–0.4) and moderate-to-higher Style Influence (0.6–0.75) tends to produce more stable, consistent output]
+[Model, Variety, Style Influence, Weirdness, Max Mode: for healing, v6.1, Variety Off, Style Influence 80–90%, Weirdness 5–25%, Max Mode on for long tracks]
 
 Notes
 [how to regenerate, extend, or layer]

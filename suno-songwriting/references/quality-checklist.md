@@ -1,6 +1,6 @@
 # Pre-Generation Quality Checklist
 
-Run through this before sending a Suno prompt to Robert. If any check fails, fix it before generation — fixing in the prompt is cheaper than re-rolling.
+Run through this before delivering a Suno song. If any check fails, fix it before generation — fixing in the prompt is cheaper than re-rolling.
 
 ## 1. Concept
 
@@ -32,7 +32,7 @@ If the concept is fuzzy, the track will feel unfocused regardless of how clean t
 ## 4. Vocal design
 
 - [ ] Vocal identity is consistent (same gender/style descriptors throughout)
-- [ ] Vocal tags repeated in every major section (anchoring against drift)
+- [ ] Vocal identity written into the Style brief, and echoed in each major section's cue (not every line)
 - [ ] Emotional shifts are intentional (soft → powerful, intimate → expansive)
 - [ ] Pronunciation risks addressed (unfamiliar words reinforced through repetition)
 
@@ -43,31 +43,39 @@ If the concept is fuzzy, the track will feel unfocused regardless of how clean t
 - [ ] Chorus has: repetition, simplicity, emotional clarity
 - [ ] Each section does ONE job
 - [ ] If environmental/FX sounds are wanted, they're written into the lyrics descriptively (not relying on `[FX]` tags alone)
+- [ ] Hook is the title, 3–8 syllables, heard early, repeated
+- [ ] At most one word from the AI-cliché ban list (`lyric-craft.md`)
+- [ ] Held notes, breaths, and stresses formatted for v6 (stretched vowels, mid-line commas, caps)
 
-## 6. Tag control
+## 6. Fields and cues
 
-- [ ] 3–5 tags per section (not more)
-- [ ] One dominant trait, others supporting
+- [ ] Style is a producer brief: identity first, instrument jobs, vocal sentence, Arc sentence, one mix line
+- [ ] Style is 250–450 characters (1,000 max), with no artist names and no negatives
+- [ ] Exclude is 3–5 short nouns
+- [ ] One cue per section, three descriptors at most, no per-line tags
 - [ ] No conflicting moods (`[Melancholy][Happy]`)
-- [ ] Tags reinforce structure, don't fight it
+- [ ] Ending stack after the last lyric
+- [ ] Lyrics under 5,000 characters
 
 ## 7. Style fusion balance (if blending genres)
 
 - [ ] Primary genre (anchor) identified
 - [ ] Secondary influences assigned roles
-- [ ] Hierarchy is reflected in tag count (more tags for dominant influence)
+- [ ] Hierarchy is reflected in the Style brief (dominant influence first, with the most instrument detail)
 - [ ] Roughly 50/30/20 weighting, not equal
 
 ## 8. Suno control parameters
 
-- [ ] Style Influence value chosen with rationale
-- [ ] Weirdness value chosen with rationale
+- [ ] Model chosen (v6.1, v6.1-wild, or v6-mini for drafts)
+- [ ] Variety set (Off unless there's a reason)
+- [ ] Style Influence and Weirdness chosen with rationale (0–100% scale)
+- [ ] Max Mode and Duration recommended
 - [ ] Values appropriate to use case (see `suno-controls.md`)
 
 ## 9. Transitions
 
 - [ ] Bridge has explicit transformation cue (not just `[Bridge]`)
-- [ ] Section changes guided with cues like `[Build]`, `[Breakdown]`, `[Atmospheric Transition]`
+- [ ] Section changes guided with short cues and described in the Style Arc sentence
 - [ ] Bridge changes something meaningful (emotion, rhythm, texture, or harmony)
 
 ## 10. Emotional progression
@@ -100,7 +108,7 @@ Rate each section out of 5:
 - Concept clarity ___
 - Structure strength ___
 - Vocal consistency ___
-- Tag control ___
+- Fields and cues ___
 - Emotional arc ___
 - Style balance ___
 

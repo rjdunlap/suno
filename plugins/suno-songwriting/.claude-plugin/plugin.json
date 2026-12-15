@@ -1,6 +1,6 @@
 {
   "name": "suno-songwriting",
-  "description": "Suno AI songwriting skill for lyrics, prompts, song structures, metatags, albums, and genre-fusion tracks.",
+  "description": "Suno v6 / v6.1 songwriting skill: lyrics, Style and Exclude prompts, song structures, section cues, settings, albums, and genre-fusion tracks.",
   "author": {
     "name": "Robert Dunlap",
     "url": "https://github.com/rjdunlap"
@@ -14,6 +14,8 @@
     "lyrics",
     "music",
     "agent-skills",
-    "claude-code"
-  ]
+    "claude-code",
+    "suno-v6"
+  ],
+  "version": "6.0.0"
 }

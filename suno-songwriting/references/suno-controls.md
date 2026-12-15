@@ -1,119 +1,96 @@
-# Suno Control Parameters
+# Suno Controls (v6 / v6.1)
 
-Style Influence and Weirdness are not part of the song — they're how Suno *interprets* the prompt. They sit in the generation behavior layer, separate from lyrics and metatags. Always recommend values when delivering a track.
+Settings are not lyrics or cues. They control how Suno *interprets* everything else, so always recommend them when delivering a track. All values are on Suno's 0–100% scale.
 
-## Style Influence — genre fidelity
+**Evidence labels used below:** *Official* = Suno's own docs or release notes. *Tested* = a published side-by-side test. *Community* = repeated r/SunoAI reports, not controlled. Treat community numbers as starting points.
 
-Controls how strictly Suno follows the described style. Think of it as: how tightly should the model stick to the genre blueprint?
+## Models
 
-### Ranges
+All pre-v6 models were retired on September 9, 2026. Old songs stay playable and can be covered or remastered, but new generations use the v6 family. *(Official)*
 
-| Value     | Behavior                                              | Best for                                     |
-|-----------|-------------------------------------------------------|----------------------------------------------|
-| 0.2–0.4   | Loose interpretation, more originality, genre drift   | Pure experimentation, avant-garde fusion     |
-| 0.5–0.7   | Balanced — recognizable structure, room for creativity | **Default for most pro work**                |
-| 0.8–1.0   | Strict genre following, predictable, less surprise    | Pure-genre exercises, album consistency      |
+| Model | Use it for | Notes |
+|---|---|---|
+| **v6.1** (default) | Finals, defined arrangements, bracketed cues, duets, long tracks | Released Dec 14, 2026: clearer vocals, better pronunciation, less stem bleed, better cue and duet handling *(Official)* |
+| **v6.1-wild** | Exploration, unusual timbres, niche genres; often rock, folk, and analog-sounding finals | More melodic variation between takes. Pair with low Weirdness *(Official + Community)* |
+| **v6** | Same role as v6.1 if v6.1 isn't available | |
+| **v6-mini** | Fast, cheap drafts to test lyric rhythm, stress, and breath points | Free tier; no commercial rights on free downloads *(Official)* |
 
-### Use higher Style Influence when:
-- Building a multi-track project where consistency matters across tracks
-- Replicating a clean, recognizable genre (pure synthwave, pure boom-bap, pure bossa nova)
-- The user wants the song to "sound like the thing" without surprises
+Workflow: draft on v6-mini until the lyric sings right, then move to v6.1 (or v6.1-wild) with Max Mode for finals.
 
-### Use lower Style Influence when:
-- Blending multiple genres (too high forces one to dominate)
-- The concept calls for genre drift as a feature
-- You want the song to feel found rather than designed
+## Variety
 
-## Weirdness — creative entropy
+When Variety is above zero, v6 rewrites your Style text differently on each take. At Off, Suno kept the Style word for word on 52 of 54 takes in one test. *(Tested, Oct 22, 2026)*
 
-Controls how far Suno deviates from "normal musical expectations." Affects:
-- Harmonic surprises
-- Structural unpredictability
-- Sound design oddities
-- Genre bending
-- Arrangement randomness
+- **Default: Off (0)** for any carefully written Style brief.
+- **Extra**: a retry option when v6 keeps producing the same default vocalist or arrangement. *(Community, disputed)*
 
-### Ranges
+Check Variety before blaming a prompt: a prompt that "stopped working" is often Variety rewriting it.
 
-| Value     | Behavior                                              | Best for                                     |
-|-----------|-------------------------------------------------------|----------------------------------------------|
-| 0.0–0.3   | Safe, conventional, predictable                       | Radio-leaning pop, accessible singles        |
-| 0.3–0.6   | Controlled experimentation, slight twists             | **Default for art-pop, cinematic, fusion**   |
-| 0.6–1.0   | Nonlinear structure, strange timbres, harmonic surprise | Avant-garde, dream-logic, intentional instability |
+## Style Influence: how strictly Suno follows the Style field
 
-### Use higher Weirdness when:
-- Building cinematic fusion or experimental hybrids
-- The song's emotional concept calls for instability (collapse, dissociation, transformation)
-- The bridge or breakdown should feel destabilizing
+| Value | Behavior | Use when |
+|---|---|---|
+| 40–60% | Loose, drifts, more surprise | Experimental work |
+| 60–75% | Balanced | **Fusion**, so one genre doesn't swallow the others |
+| **80–90%** | Close adherence | **Default for most v6 work** |
+| 90–95% | Strict | Pure-genre tracks, album consistency |
 
-### Use lower Weirdness when:
-- Building a clean hook-driven pop song
-- Consistency across multiple album tracks matters
-- The user wants a "pro" sound without surprises
+v6 drifts toward generic pop more than older models did; most r/SunoAI users run 80–95% for fidelity. *(Community, widely confirmed)*
 
-## The combination matters
+## Weirdness: how far Suno deviates from convention
 
-These controls interact. Treat them as a system:
+| Value | Behavior | Use when |
+|---|---|---|
+| 0–20% | Safe, conventional | Clean pop, healing, focus, kids |
+| **20–35%** | Controlled | **Default for most v6 work** |
+| 35–55% | Noticeable twists | Fusion, cinematic, art-pop |
+| 55–80% | Nonlinear, strange timbres | Avant-garde, dream logic, intentional instability |
 
-| Style Influence | Weirdness | Result                                                    |
-|-----------------|-----------|-----------------------------------------------------------|
-| High + Low      | —         | Pure-genre, predictable, "textbook"                      |
-| High + High     | —         | Genre with surprise — risk of feeling forced              |
-| Low + Low       | —         | Loose and conventional — often feels generic              |
-| Low + High      | —         | Maximum chaos, hard to anchor identity                    |
-| Mid + Mid       | —         | The pro sweet spot for most work                          |
+Suno describes 50% as the "normal" result. *(Official)* The community consensus for v6 is lower, 0–35%, because high values pull v6 off the brief. *(Community, widely confirmed)*
 
-The trade-off:
+## Max Mode
 
-| Slider          | What it locks   | What it frees    |
-|-----------------|-----------------|------------------|
-| Style Influence ↑ | Genre accuracy | Creativity       |
-| Weirdness ↑       | Predictability | Innovation       |
+A toggle that costs about double the credits per generation. Suno recommends it for songs over two minutes, covers, style transfers, and vocal consistency. *(Official)* Users report it helps syllable timing and late-song degradation, though not always. *(Community, disputed)*
 
-You're balancing **identity vs. surprise**.
+Recommend it for finals, not drafts.
 
-## Default presets by use case
+## Audio Influence
 
-### Standard pro track
-- Style Influence: 0.5–0.7
-- Weirdness: 0.4–0.65
+Only shows when an upload is involved (cover, voice memo, riff seed, stem). Community starting point: **72–76%** to keep the melody while changing the sound; up to 90–100% with Weirdness near 0 to lock the melody. *(Community)*
 
-### Hybrid / fusion work
-- Style Influence: 0.45–0.6
-- Weirdness: 0.5–0.75
+## Duration
 
-### Ambient / devotional / sound healing
-- Style Influence: 0.6–0.75
-- Weirdness: 0.3–0.5
-- (Consistency and gentleness matter more than surprise.)
+Set Duration about a minute longer than the song needs. Extra runway stops v6 compressing syllables, and the ending stack (`[Instrumental Outro] [Hard Stop] [End]`) stops it padding. *(Community)*
 
-### Cinematic / dramatic narrative
-- Style Influence: 0.55–0.7
-- Weirdness: 0.5–0.7
+## Presets by use case
 
-### Clean pop / radio-leaning
-- Style Influence: 0.65–0.8
-- Weirdness: 0.2–0.4
+| Use case | Model | Variety | Style Influence | Weirdness | Max Mode |
+|---|---|---|---|---|---|
+| Standard song | v6.1 | Off | 80–90% | 20–35% | Finals |
+| Clean pop / radio | v6.1 | Off | 85–95% | 10–25% | Finals |
+| Rock / folk / analog | v6.1-wild | Off | 80–90% | 10–30% | Finals |
+| Fusion / hybrid | v6.1 | Off | 60–75% | 35–55% | Finals |
+| Cinematic / dramatic | v6.1 | Off | 75–85% | 30–50% | On |
+| Ambient / healing / sleep / focus | v6.1 | Off | 80–90% | 5–25% | On for long tracks |
+| Kids / family | v6.1 | Off | 85–95% | 5–20% | Finals |
+| Experimental / avant-garde | v6.1-wild | Off or Extra | 40–60% | 55–80% | Optional |
+| Lyric-rhythm draft | v6-mini | Off | 80% | 20% | Off |
 
-### Experimental / avant-garde
-- Style Influence: 0.3–0.5
-- Weirdness: 0.65–0.9
+## How the sliders interact
 
-## Why these aren't in the lyrics
+| Style Influence | Weirdness | Result |
+|---|---|---|
+| High | Low | Pure genre, predictable, "textbook" |
+| High | High | Genre with surprise; can feel forced |
+| Low | Low | Loose and conventional; often generic |
+| Low | High | Maximum chaos, hard to anchor |
 
-Conceptually:
+You're balancing **identity vs. surprise**. Move one slider at a time, and judge each change on at least two takes; v6's take-to-take variance can be bigger than a small slider move.
 
-- **Lyrics** = narrative content (what is being said)
-- **Metatags** = arrangement instructions (how the song is performed)
-- **Style Influence** = genre fidelity (how tightly the AI adheres to the style)
-- **Weirdness** = creative entropy (how much the AI is allowed to surprise you)
+## Delivering settings
 
-Lyrics and metatags are *what is being performed*. Style Influence and Weirdness are *how Suno interprets everything*. They live outside the song itself, which is why they belong in a settings panel rather than in the prompt body.
+Always give one line with a rationale:
 
-## When delivering to Robert
+> "**v6.1, Variety Off, Style Influence 70%, Weirdness 45%, Max Mode on**: balanced fusion that lets the [primary] motifs morph into the [secondary] bed without losing identity."
 
-Always include a one-line recommendation with rationale:
-
-> "**Style Influence: 0.55, Weirdness: 0.6** — balanced fusion that lets the [primary] motifs morph into the [secondary] bed without losing identity."
-
-The rationale teaches the why, which lets him adjust intuitively next time.
+The rationale teaches the why, so the user can adjust by feel next time.
