@@ -1,0 +1,21 @@
+{
+  "name": "gemini-music",
+  "description": "Gemini (Lyria) music prompt skill: score bibles, key-first prompts, timed sections, phrase-aligned endings, and cue-to-cue handoffs for multi-cue instrumental scores.",
+  "author": {
+    "name": "Robert Dunlap",
+    "url": "https://github.com/rjdunlap"
+  },
+  "homepage": "https://github.com/rjdunlap/suno",
+  "repository": "https://github.com/rjdunlap/suno",
+  "license": "MIT",
+  "keywords": [
+    "gemini",
+    "lyria",
+    "music",
+    "game-music",
+    "soundtrack",
+    "agent-skills",
+    "claude-code"
+  ],
+  "version": "1.0.0"
+}

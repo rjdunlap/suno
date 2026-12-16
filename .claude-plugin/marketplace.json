@@ -10,6 +10,12 @@
       "source": "./plugins/suno-songwriting",
       "description": "Suno v6 / v6.1 songwriting skill: lyrics, Style and Exclude prompts, song structures, section cues, settings, albums, and genre-fusion tracks.",
       "version": "6.0.0"
+    },
+    {
+      "name": "gemini-music",
+      "source": "./plugins/gemini-music",
+      "description": "Gemini (Lyria) music prompt skill: score bibles, key-first prompts, timed sections, phrase-aligned endings, and cue-to-cue handoffs for multi-cue instrumental scores.",
+      "version": "1.0.0"
     }
   ]
 }
