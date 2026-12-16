@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Copy the canonical skill to its mirrors and rebuild the .skill bundle.
+"""Copy each canonical skill to its mirrors and rebuild its .skill bundle.
 
-The source of truth is suno-songwriting/. Run this after every edit:
+The source of truth for each skill is its top-level folder (suno-songwriting/,
+gemini-music/). Run this after every edit:
 
     python3 scripts/sync.py          # sync mirrors and rebuild the zip
     python3 scripts/sync.py --check  # exit 1 if anything is out of date (for CI)
@@ -17,29 +18,31 @@ import sys
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "suno-songwriting")
-MIRRORS = [
-    os.path.join(ROOT, "skills", "suno-songwriting"),
-    os.path.join(ROOT, "plugins", "suno-songwriting", "skills", "suno-songwriting"),
-]
-BUNDLE = os.path.join(ROOT, "suno-songwriting.skill")
+SKILLS = ["suno-songwriting", "gemini-music"]
 SKIP = {"__pycache__", ".DS_Store"}
 FIXED_TIME = (2026, 1, 1, 0, 0, 0)  # stable zip bytes across runs
 
 
-def source_files():
+def mirrors(name):
+    return [
+        os.path.join(ROOT, "skills", name),
+        os.path.join(ROOT, "plugins", name, "skills", name),
+    ]
+
+
+def source_files(src):
     out = []
-    for dirpath, dirnames, filenames in os.walk(SRC):
+    for dirpath, dirnames, filenames in os.walk(src):
         dirnames[:] = sorted(d for d in dirnames if d not in SKIP)
         for name in sorted(filenames):
             if name in SKIP or name.endswith(".pyc"):
                 continue
             full = os.path.join(dirpath, name)
-            out.append(os.path.relpath(full, SRC))
+            out.append(os.path.relpath(full, src))
     return out
 
 
-def mirror_in_sync(dest, files):
+def mirror_in_sync(src, dest, files):
     if not os.path.isdir(dest):
         return False
     for dirpath, _, filenames in os.walk(dest):
@@ -49,45 +52,52 @@ def mirror_in_sync(dest, files):
                 return False
     return all(
         os.path.isfile(os.path.join(dest, rel))
-        and filecmp.cmp(os.path.join(SRC, rel), os.path.join(dest, rel), shallow=False)
+        and filecmp.cmp(os.path.join(src, rel), os.path.join(dest, rel), shallow=False)
         for rel in files
     )
 
 
-def build_zip_bytes(files):
+def build_zip_bytes(name, src, files):
     import io
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
         for rel in files:
-            arc = "suno-songwriting/" + rel.replace(os.sep, "/")
+            arc = name + "/" + rel.replace(os.sep, "/")
             info = zipfile.ZipInfo(arc, date_time=FIXED_TIME)
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
-            with open(os.path.join(SRC, rel), "rb") as f:
+            with open(os.path.join(src, rel), "rb") as f:
                 z.writestr(info, f.read())
     return buf.getvalue()
 
 
-def main():
-    check = "--check" in sys.argv
-    files = source_files()
-    stale = []
+def sync_skill(name, check, stale):
+    src = os.path.join(ROOT, name)
+    files = source_files(src)
 
-    for dest in MIRRORS:
-        if mirror_in_sync(dest, set(files)):
+    for dest in mirrors(name):
+        if mirror_in_sync(src, dest, set(files)):
             continue
         stale.append(os.path.relpath(dest, ROOT))
         if not check:
             shutil.rmtree(dest, ignore_errors=True)
-            shutil.copytree(SRC, dest, ignore=shutil.ignore_patterns(*SKIP, "*.pyc"))
+            shutil.copytree(src, dest, ignore=shutil.ignore_patterns(*SKIP, "*.pyc"))
 
-    data = build_zip_bytes(files)
-    current = open(BUNDLE, "rb").read() if os.path.exists(BUNDLE) else b""
+    bundle = os.path.join(ROOT, name + ".skill")
+    data = build_zip_bytes(name, src, files)
+    current = open(bundle, "rb").read() if os.path.exists(bundle) else b""
     if data != current:
-        stale.append(os.path.relpath(BUNDLE, ROOT))
+        stale.append(os.path.relpath(bundle, ROOT))
         if not check:
-            with open(BUNDLE, "wb") as f:
+            with open(bundle, "wb") as f:
                 f.write(data)
+
+
+def main():
+    check = "--check" in sys.argv
+    stale = []
+    for name in SKILLS:
+        sync_skill(name, check, stale)
 
     if check:
         if stale:

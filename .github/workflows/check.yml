@@ -12,9 +12,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Mirrors and .skill bundle match suno-songwriting/
+      - name: Mirrors and .skill bundles match their canonical folders
         run: python3 scripts/sync.py --check
       - name: Good fixture lints clean
         run: python3 suno-songwriting/scripts/lint_song.py evals/fixtures/good.md
       - name: Bad fixture fails lint
         run: "! python3 suno-songwriting/scripts/lint_song.py evals/fixtures/bad.md"
+      - name: Good Gemini prompt fixture lints clean
+        run: python3 gemini-music/scripts/lint_prompt.py evals/gemini-music/fixtures/good.md
+      - name: Bad Gemini prompt fixture fails lint
+        run: "! python3 gemini-music/scripts/lint_prompt.py evals/gemini-music/fixtures/bad.md"

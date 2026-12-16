@@ -1,6 +1,6 @@
 {
   "name": "suno-songwriting",
   "version": "6.0.0",
-  "description": "Suno v6 / v6.1 songwriting skill: lyrics, Style and Exclude prompts, song structures, section cues, settings, albums, and genre-fusion tracks.",
+  "description": "Suno v6 / v6.1 songwriting skill (lyrics, Style and Exclude prompts, structures, settings, albums, genre fusion) plus a Gemini (Lyria) music prompt skill for multi-cue instrumental scores.",
   "homepage": "https://github.com/rjdunlap/suno"
 }

@@ -4,6 +4,8 @@ A portable Agent Skill for writing structurally sound, performance-ready songs f
 
 Version 6.0.0 targets Suno v6.1 (December 2026). See [`CHANGELOG.md`](CHANGELOG.md).
 
+This repo also carries a second skill, [`gemini-music/`](gemini-music/), for writing **Gemini (Lyria)** music prompts: instrumental cues and multi-cue scores (game levels, scenes) that share one key, one tempo and named motifs. See [Gemini Music Skill](#gemini-music-skill) below.
+
 ## Browse the Skill
 
 The canonical readable source lives in [`suno-songwriting/`](suno-songwriting/):
@@ -64,18 +66,37 @@ Each song comes back as separate fields you paste into Suno's Custom mode: **Tit
 - [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) - Claude Code marketplace manifest
 - [`gemini-extension.json`](gemini-extension.json) - Gemini CLI extension manifest
 - [`suno-songwriting.skill`](suno-songwriting.skill) - packaged skill bundle
-- [`evals/`](evals/) - eval prompts and lint fixtures (not installed)
-- [`scripts/sync.py`](scripts/sync.py) - copies `suno-songwriting/` to the mirrors and rebuilds the bundle
+- [`gemini-music/`](gemini-music/), [`skills/gemini-music/`](skills/gemini-music/), [`plugins/gemini-music/`](plugins/gemini-music/), [`gemini-music.skill`](gemini-music.skill) - the Gemini music skill, same layout
+- [`evals/`](evals/) - eval prompts and lint fixtures (not installed); [`evals/gemini-music/`](evals/gemini-music/) for the Gemini skill
+- [`scripts/sync.py`](scripts/sync.py) - copies each canonical skill folder to its mirrors and rebuilds its bundle
 
 ## Editing
 
-Edit only `suno-songwriting/`, then run:
+Edit only the canonical folders (`suno-songwriting/`, `gemini-music/`), then run:
 
 ```text
 python3 scripts/sync.py
 ```
 
 CI runs `python3 scripts/sync.py --check` and fails if a mirror or the bundle is out of date.
+
+## Gemini Music Skill
+
+[`gemini-music/SKILL.md`](gemini-music/SKILL.md) covers what Gemini's music tool can and can't do (about 3 minutes per track; tempo holds, key drifts; it can't review audio it wasn't given), the score bible, key-first prompts that name only one key, timed sections with intensity, 8-bar phrases that resolve on a target time, choosing hard-stop vs held-tail endings, and passing each cue's end state into the next.
+
+- [`gemini-music/references/`](gemini-music/references/): a blank score bible template, stitching steps, and a worked example from a game's 15-minute match score.
+- [`gemini-music/scripts/lint_prompt.py`](gemini-music/scripts/lint_prompt.py) checks prompts (one key, key first, timed sections on bar lines, ending, length).
+- [`gemini-music/scripts/analyze_cue.py`](gemini-music/scripts/analyze_cue.py) measures what came back: length, tempo, key and ending (`pip install librosa`).
+
+Install it the same ways as the Suno skill, swapping the name:
+
+```text
+/plugin install gemini-music@suno
+npx codex-marketplace add rjdunlap/suno/skills/gemini-music --skill
+gemini skills install https://github.com/rjdunlap/suno.git --path skills/gemini-music
+```
+
+For Claude.ai, upload [`gemini-music.skill`](gemini-music.skill).
 
 ## Marketplace Discovery
 
@@ -85,4 +106,4 @@ For Claude Code discovery, this repository includes [`.claude-plugin/marketplace
 
 ## Discovery Keywords
 
-Suno, Suno AI, Suno v6, Suno v6.1, songwriting, AI music, lyrics, lyric writing, song prompts, metatags, chorus, hook, bridge, verse, album construction, genre fusion, Agent Skills, Claude Skills, Claude Code plugin, Codex Skills, Gemini CLI extension, Gemini Skills.
+Suno, Suno AI, Suno v6, Suno v6.1, Gemini music, Lyria, game music, soundtrack, score bible, songwriting, AI music, lyrics, lyric writing, song prompts, metatags, chorus, hook, bridge, verse, album construction, genre fusion, Agent Skills, Claude Skills, Claude Code plugin, Codex Skills, Gemini CLI extension, Gemini Skills.
